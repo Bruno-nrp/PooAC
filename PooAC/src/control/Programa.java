@@ -111,10 +111,12 @@ public class Programa {
         System.out.println("Evento: " + palestra1.getTitulo());
         System.out.println("Palestrante: " + palestra1.getPalestrante().getNome());
         System.out.println("Local: " + palestra1.getLocal().getNomeIdentificador());
+        System.out.println("Data: " + palestra1.getData());
+        System.out.println("Duração: " + palestra1.getDuracaoHoras() + " horas");
         System.out.println("Número de inscritos: " + palestra1.getParticipantes().size());
         System.out.println("Lista de Inscritos (" + palestra1.getTitulo() + "):");
         for (Participante p : palestra1.getParticipantes()) {
-            System.out.println("Nome: " + p.getNome() + " / Curso: " + p.getCurso());
+            System.out.println("Nome: " + p.getNome() + " / Curso: " + p.getCurso() + " / Cpf: " + p.getCpf());
         }
 
         System.out.println("==========================================================");
@@ -122,9 +124,11 @@ public class Programa {
         System.out.println("Evento: " + minicurso1.getTitulo());
         System.out.println("Instrutor: " + minicurso1.getInstrutores().get(0).getNome());
         System.out.println("Local: " + minicurso1.getLocal().getNomeIdentificador());
+        System.out.println("Data: " + minicurso1.getData());
+        System.out.println("Duração: " + minicurso1.getDuracaoHoras() + " horas");
         System.out.println("Número de inscritos: " + minicurso1.getParticipantes().size());
         for (Participante p : minicurso1.getParticipantes()) {
-            System.out.println("Nome: " + p.getNome() + " / Curso: " + p.getCurso());
+            System.out.println("Nome: " + p.getNome() + " / Curso: " + p.getCurso() + " / Cpf: " + p.getCpf());
         }
 
     }
